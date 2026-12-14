@@ -1,0 +1,7 @@
+node_modules
+dist
+.env.local
+.env.*.local
+*.log
+# Protect real legal case records from being committed to Git
+supabase/002_import_678_cases_v3.sql
